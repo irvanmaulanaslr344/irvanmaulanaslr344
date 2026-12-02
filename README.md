@@ -17,8 +17,6 @@ I believe that growth requires consistency and a willingness to keep learning. T
 
 ### 🛠️ Tech Stack & Tools
 
-### 🛠️ Tech Stack & Tools
-
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=9&theme=light" />
