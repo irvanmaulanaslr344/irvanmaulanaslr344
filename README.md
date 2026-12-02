@@ -19,8 +19,7 @@ I believe that growth requires consistency and a willingness to keep learning. T
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,spring,mysql,redis,docker,nginx,git,github,vscode&perline=10&theme=light" />  </a>
-  <br />
+    <img src="https://skillicons.dev/icons?i=java,py,spring,maven,mysql,redis,docker,nginx,git,github,vscode&perline=6&theme=light" />  <br />
   <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=white" alt="Bruno" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
