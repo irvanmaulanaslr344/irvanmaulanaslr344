@@ -17,6 +17,8 @@ I believe that growth requires consistency and a willingness to keep learning. T
 
 ### 🛠️ Tech Stack & Tools
 
+### 🛠️ Tech Stack & Tools
+
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=9&theme=light" />
@@ -24,4 +26,16 @@ I believe that growth requires consistency and a willingness to keep learning. T
   <br />
   <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=white" alt="Bruno" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+</p>
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-KAMU" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/USERNAME-INSTAGRAM-KAMU" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </p>
