@@ -19,11 +19,7 @@ I believe that growth requires consistency and a willingness to keep learning. T
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=5&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=5&theme=light" />
-      <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=5&theme=dark" />
-    </picture>
+    <img src="https://skillicons.dev/icons?i=java,py,spring,mysql,docker,nginx,git,github,vscode&perline=9&theme=light" />
   </a>
 </p>
 
